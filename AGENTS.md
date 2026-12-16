@@ -2,6 +2,17 @@
 
 This repo holds Harnoor's favorite fonts, pairings, motion styles and the graphics projects built from them. See [README.md](README.md) for the full catalog.
 
+## Start every video edit here
+
+Read the shared rules below and the selected style's `.claude/skills/<style>/SKILL.md` before cutting. A fast turnaround still includes a layered Final Cut project, an opening title and running captions for shorts. For a revision, preserve the approved cut points and pacing unless Harnoor asks to recut.
+
+### Final Cut handoff checks
+
+- Use the original camera on the spine. Connect the screen recording with its own editable crop and transform. Measure the audio offset, apply it to each source range, then check a visible command and its result near the beginning, middle and end. Keep the relevant toolbar and result in frame.
+- Keep each heading line, caption phrase, background plate and graphic independently selectable. Prefer native Final Cut titles for wording changes. Keep alpha renders available for styled overlays and include an SRT for shorts. For a 1080 × 1920 Skydive-style split, start captions around 65 px, shrink long lines to fit, and check the seam and face at playback size.
+- Give dialogue, music and each sound cue independent controls. Mute duplicate camera and screen audio when using cleaned dialogue.
+- Validate the XML against Final Cut's installed DTD. Open a new version and verify the actual timeline contains separate source clips, titles and audio. Check the first frame, a split shot and the reveal. A rendered preview only verifies the export.
+
 ## Picking a style: best fit, no default
 
 **No style is the default (Harnoor, Dec 8, 2026: "don't have default styles like warm or witty pick based on best suitability from now").** When he names a style, use it. When he doesn't, pick the style that best suits the video's content, footage and tone from all the styles below. Don't ask him to choose. Say in one line which style you picked and why, write it in `project.md`, then build. A rough guide:

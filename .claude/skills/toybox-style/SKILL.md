@@ -7,7 +7,7 @@ description: Harnoor's "Toybox" short-form style, the cartoonish one, learned fr
 
 Learned on Nov 20, 2026 from two Instagram reels about the same free interactive course. The first used blue paper, phone cards, handwritten captions and bubble-letter titles. The second used a hard split, with the site on top, the face below and captions on the seam. Harnoor called the result "a cartoonish style" and asked for it as a named style. The name "Toybox" is ours. We take the techniques only: none of either creator's footage, lines or branding.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see CLAUDE.md, **Picking a style**).
+No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
 
 **Core idea:** a playful tool-share reel ("someone just built X, and it's free"). The real product carries most of the runtime. The face is home base on the split, and the blue paper stage is a "look at this" moment, where one feature at a time pops in like a toy. It suits free tools, courses, open-source repos and sites with good visuals.
 
@@ -27,7 +27,7 @@ Measured with ffprobe, scene detection, pixel sampling and AssemblyAI transcript
 
 ## Script format (both references share it)
 
-Borrow the beat order, never the lines. CLAUDE.md says reference reels are never copied word for word, so the hook must be in Harnoor's own words.
+Borrow the beat order, never the lines. AGENTS.md says reference reels are never copied word for word, so the hook must be in Harnoor's own words.
 
 1. **Hook (0–5 s):** who built it, that it's free, what it is, and the twist (animated, interactive). Put a spoken number or word on screen as bubble-letter art.
 2. **Proof (about 5 s):** a count ("40 lessons") plus three named topics plus two famous examples.

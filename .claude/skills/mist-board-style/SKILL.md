@@ -7,7 +7,7 @@ description: Harnoor's "Mist Board" short-form style, learned from a reference r
 
 Learned from one Instagram reel Harnoor linked on Dec 7, 2026: an 84.5 s news explainer about an AI lab opening an office in a new country. It is a creator's reel with a school end card, not Harnoor's. First called "Visual Using" (as dictated); Harnoor picked the name Mist Board on Dec 8, 2026, after its warm frosted default board. The download and transcript stay in `videos/visual-using-reference/` and are never committed. This skill takes the structure only: none of the creator's footage, face, lines, frames or branding.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see CLAUDE.md, **Picking a style**).
+No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
 
 **Core idea:** a talking-head reel where the visuals do the talking. After the hook, the face is the exception. Every phrase gets its own small animated board, and each board carries the words itself: a short label with one accent word, plus the thing being named (a photo tile, the logos, the map, the number). Best for news, "why X is doing Y" and explainers with many named things (companies, places, rules, numbers). Not for demos, tutorials or anything that needs a screen recording.
 

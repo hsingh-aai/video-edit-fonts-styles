@@ -7,7 +7,7 @@ description: Harnoor's "Graph Paper" short-form video style, learned from a refe
 
 Learned from one Instagram reel Harnoor downloaded on Nov 13, 2026: a 79 s news explainer about a chip maker's software lock-in. **The creator's handle is not visible in the video, so this is credited as "a reference reel".** The file stays in Harnoor's Downloads and is never committed. This skill takes the techniques only: none of the creator's footage, face, frames or branding.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see CLAUDE.md, **Picking a style**).
+No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
 
 **Core idea:** the reel is a whiteboard explainer with a face under it. The paper never changes and the camera card never moves, so all the attention goes to one small drawing that builds piece by piece in the top band, each piece landing on the word that names it. Best for "here's the history" and "here's why this matters" reels: news with a backstory, a timeline, a mechanism, a before and after.
 

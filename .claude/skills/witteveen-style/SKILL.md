@@ -11,7 +11,7 @@ description: Harnoor's "Midnight Board" long-form 16:9 style (learned Nov 2026 f
 
 **Good for:** model launches, benchmark and pricing breakdowns, "is X worth it", tool comparisons, paper or policy walkthroughs: any video where the sources carry the argument and Harnoor doesn't need to be on camera.
 
-**It is optional.** Load it only when Harnoor asks for it by name. No style is the default; pick by fit (CLAUDE.md, **Picking a style**).
+**It is optional.** Load it only when Harnoor asks for it by name. No style is the default; pick by fit (AGENTS.md, **Picking a style**).
 
 Sample stills: [styles/samples/witteveen/](../../../styles/samples/witteveen/) (made with `kit/sample.py`, sample data only). Gallery frame: [styles/screenshots/long-midnight-board.jpg](../../../styles/screenshots/long-midnight-board.jpg).
 
@@ -134,7 +134,7 @@ Measured on the reference, then my settings for Harnoor.
 - **Holds:** a finished board holds 1.5 s or more before the change; a crop holds 3 s or more.
 - **Colour discipline:** blue = subject, orange = rival, yellow = his voice. Never a second accent on a drawn graphic.
 - **Words:** 6 or fewer per board besides numbers, sources and what's inside a capture. Hand notes 4 or fewer.
-- **Real first:** if a real page exists, capture it; draw only what can't be captured. Tag a drawing "illustrative" only when it could be read as a real screen or real data (made-up code, a mock invoice). Obvious drawings (flow boxes, bubbles, gauges) get no label, per CLAUDE.md's no-meta-labels rule.
+- **Real first:** if a real page exists, capture it; draw only what can't be captured. Tag a drawing "illustrative" only when it could be read as a real screen or real data (made-up code, a mock invoice). Obvious drawings (flow boxes, bubbles, gauges) get no label, per AGENTS.md's no-meta-labels rule.
 - **Sources:** every capture and every redrawn number gets a pill or a grey source line.
 - **Margins:** 120 px left, 100 px top, nothing within 60 px of an edge.
 - **End frame:** the question bubbles, held to the last word. No end card.

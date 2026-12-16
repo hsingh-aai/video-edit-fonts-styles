@@ -187,7 +187,7 @@ On Nov 9, 2026 I asked for every style to be lifted to the level of two creators
 
 <img src="styles/screenshots/warm-witty.jpg" alt="Warm & witty: Zoox reel" width="270">
 
-One of my styles. **No style is the default (Dec 8, 2026):** each video gets the style that suits it best, picked by fit unless I name one (see CLAUDE.md, *Picking a style*). It's visual, not text-heavy. I'm the builder who actually tries things.
+One of my styles. **No style is the default (Dec 8, 2026):** each video gets the style that suits it best, picked by fit unless I name one (see AGENTS.md, *Picking a style*). It's visual, not text-heavy. I'm the builder who actually tries things.
 
 - **Animated UI cards first:** generic UI that acts out the line, such as a fare that counts up, an itinerary whose layover stretches, a calendar where the flight drags earlier, an incoming-call screen, a 2 AM lock screen, or a comment box typing the keyword.
 - **Stickers over the footage** where UI can't show the idea, in the chest band under my chin (captions sit above my head), each landing on its payoff word:

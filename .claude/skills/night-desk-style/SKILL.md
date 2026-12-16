@@ -67,7 +67,7 @@ Shared rules across all styles: [What makes it premium](../../../README.md#what-
 ## Build order
 1. Transcribe with AssemblyAI (`~/Developer/video-use/helpers/transcribe.py`; the key is in `~/.zshrc`, never print it).
 2. Cut with `scripts/cut.py`: loose, word-anchored keeps. Write `tight_map.json` with a `mode` per piece (`F` face at scale 1.0/1.25/1.5, `S` screen with focus and zoom, `CH` chapter, `BD` board).
-3. Sync the screen (`sync_screen.py`, xcorr). Render the screen, board and chapter sections as opaque 1920×1080 clips **without** the corner cam, one clip per contiguous run (`render_pieces.py`). The corner cam is its own alpha clip (yellow ring included) on its own lane, cut to the same runs (CLAUDE.md "Layer everything"). Re-trimming the spine under a section desyncs the cam, so re-run the render.
+3. Sync the screen (`sync_screen.py`, xcorr). Render the screen, board and chapter sections as opaque 1920×1080 clips **without** the corner cam, one clip per contiguous run (`render_pieces.py`). The corner cam is its own alpha clip (yellow ring included) on its own lane, cut to the same runs (AGENTS.md "Layer everything"). Re-trimming the spine under a section desyncs the cam, so re-run the render.
 4. Render slams and notes as ProRes 4444 alpha clips on lane 3.
 5. Run audio (bed, SFX), the preview, then the FCPXML.
 

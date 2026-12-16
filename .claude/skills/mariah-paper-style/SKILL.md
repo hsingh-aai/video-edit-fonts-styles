@@ -7,7 +7,7 @@ description: Harnoor's "Mariah Paper" short-form video style, learned from a ref
 
 Learned from one Instagram reel Harnoor downloaded on Nov 15, 2026: a 68 s "first thing to do with the new model" tip reel with two comment calls. **The creator's handle is not visible in the video; "Mariah" is the name Harnoor gave the style.** The file stays in Harnoor's Downloads and is never committed. This skill takes the techniques only: none of the creator's footage, face, frames or branding.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see CLAUDE.md, **Picking a style**).
+No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
 
 **Core idea:** a fast, direct-to-camera tip where every claim is backed by the real screen within a second of being said. The face is the home base. Proof either sits on the face as a card, pushes the face down by taking the top of the frame, or replaces it with a paper board for a few seconds. Two paper colours do the sorting: **cream crumpled paper for "read this with me"** (a post, a diagram) and **red paper for "look at this number"** (a table, a chart, a stack of releases). Best for tool tips, model or product news and "here's what I do" reels that end in a comment keyword.
 

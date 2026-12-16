@@ -5,7 +5,7 @@ description: Harnoor's "warm & witty" video style: animated generic UI cards tha
 
 # Warm & witty
 
-One of Harnoor's styles. Since Dec 8, 2026 no style is the default, so pick this when he asks for it or when it fits the video best (CLAUDE.md, **Picking a style**). The full reference build is **videos/travelopod/**: a sponsored 9:16 talking-head reel, Oct 2026.
+One of Harnoor's styles. Since Dec 8, 2026 no style is the default, so pick this when he asks for it or when it fits the video best (AGENTS.md, **Picking a style**). The full reference build is **videos/travelopod/**: a sponsored 9:16 talking-head reel, Oct 2026.
 
 **Core idea:** visual, not text-heavy. Show results as objects (stickers, drawings, UI) instead of sentences. **Default to an animated generic UI card that acts out the line** (a fare that counts up, an itinerary whose layover stretches, a calendar where the flight drags earlier, an incoming call, a 2 AM lock screen, a comment box typing the keyword). Use a word pill only when no UI can show the idea. **No sticky notes or handwritten text asides.** Harnoor's dry aside becomes a **visual aside**: a small drawn object, icon or mini illustration with a label of 3 words at most (see signature move 2). Harnoor is the builder who tries things, with dry asides told in pictures and a recurring verdict sticker.
 
@@ -171,4 +171,4 @@ Paths at the top of each script are project-specific. Point `E`/`SRC` at the new
 - **Don't invent claims for a sponsor.** Illustrative prices or durations on screen must be flagged to Harnoor or replaced with real numbers before a paid post.
 - Confirm the plan in plain English before cutting (video-use hard rule). After that, iterate quickly on feedback.
 - Self-check renders with contact sheets at every sticker moment and cut before showing Harnoor.
-- Thinking Orbs stay an occasional accent for AI-themed beats (see `CLAUDE.md`). They're compatible with this style.
+- Thinking Orbs stay an occasional accent for AI-themed beats (see `AGENTS.md`). They're compatible with this style.

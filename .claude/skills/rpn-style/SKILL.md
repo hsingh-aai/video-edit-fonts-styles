@@ -7,7 +7,7 @@ description: Harnoor's "RPN" short-form video style, learned from a Roberto P. N
 
 Learned from one reel by **Roberto P. Nickson ([@rpn](https://www.instagram.com/rpn/))**: "8 free design skills", 62.8 s, posted 9 Nov 2026 (`instagram.com/reel/DfhuN7yAX8P`). Harnoor asked to reverse-engineer it as "RPN". The local copy lives in `example videos/rpn/` and is never committed. This skill takes the techniques only: none of his footage, face, branding or clips.
 
-No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see CLAUDE.md, **Picking a style**).
+No style is the default (Dec 8, 2026): use this when Harnoor asks for it, or pick it yourself when it suits the video best (see AGENTS.md, **Picking a style**).
 
 **Core idea:** the top half never stops showing the real thing. He talks fast below, and above him the actual product, page or terminal he is naming is on screen within a beat of the word. Captions are tiny and out of the way. The reel ends on a frame built to be screenshotted. Best for tool lists, "X free things" and how-to reels where every item has a real page or demo to show.
 

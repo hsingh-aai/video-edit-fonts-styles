@@ -20,7 +20,7 @@ Start from the closest of these scripts. Don't redesign.
   - His eyes land about 45% down the lower half (y ≈ 1390–1430), with his chin near the bottom edge.
   - He nudged only one shot, and only slightly (scale 1.031, position 0.864 −27.973). Start from the fixed value and change a shot only when a still shows his head cut off.
   - The top visuals stay at position (0, 25). Full-face and CTA pieces get no transform.
-  - This replaces the Nov 21 "hair 40–80 px under the seam" crop, the face-tracked 0.775 scale with blurred strips, and CLAUDE.md's old 0.925 "don't crop in" value on Sky Blue Split.
+  - This replaces the Nov 21 "hair 40–80 px under the seam" crop, the face-tracked 0.775 scale with blurred strips, and AGENTS.md's old 0.925 "don't crop in" value on Sky Blue Split.
 - **Captions on the seam** (centre y 960): lowercase Poppins ExtraBold, 74 px, white with a 7 px black stroke and a soft shadow, 1–3 words (16 characters at most). They pop from 86% to 100% over 0.12 s. There's no text on his face, ever.
 - **Switch to full face a few times.** Two or three short punchy lines go full frame, for example "here are the results", "but there is a silver lining" or "so agents do help". Put the caption in the top band (y ≈ 300) above his head. Harnoor: "switch full screen back and forth, very few times". More than three starts to look like a different style.
 - **Opening title by 2 s:** 4–5 words of the hook in the caption type, at the bottom of the top half just above the seam caption, gone when the burst cuts in (move the burst a little later if the title needs the first 2 s). It goes on its own "Title" lane.
@@ -43,7 +43,7 @@ Follow `.claude/skills/match-cut-intro/`: 8 images × 4 frames, starting on the 
 
 ## Edit (real footage)
 
-- Transcribe with AssemblyAI. Keep the clean take of each line and drop the false starts and any take that states a wrong number. Inside a take, cut pauses over 0.3 s down to about 0.16 s and keep every word. The word-finish rule in CLAUDE.md applies.
+- Transcribe with AssemblyAI. Keep the clean take of each line and drop the false starts and any take that states a wrong number. Inside a take, cut pauses over 0.3 s down to about 0.16 s and keep every word. The word-finish rule in AGENTS.md applies.
 
 ## Sound
 
@@ -70,7 +70,7 @@ Shared rules and the measurements behind them: [What makes it premium](../../../
   - Full-face and CTA pieces get no transform.
   - Full-face beats must start and end on piece boundaries, so force cuts there.
 - **Lane 1:** the top-half visuals and the burst as ProRes 4444 alpha runs, opaque over the top half on split shots, so no crop is needed.
-- **Their own lanes above it** (CLAUDE.md "Layer everything"): captions, the opening "Title", then the chips and the CTA and link pills, each a separate alpha clip with a clear name. The reference builds baked these into the one overlay; split them on new builds.
+- **Their own lanes above it** (AGENTS.md "Layer everything"): captions, the opening "Title", then the chips and the CTA and link pills, each a separate alpha clip with a clear name. The reference builds baked these into the one overlay; split them on new builds.
 - **Lane −1:** the match-cut SFX stem.
 
 ## Deliver
