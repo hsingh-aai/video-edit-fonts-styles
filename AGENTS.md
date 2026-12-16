@@ -10,6 +10,7 @@ Read the shared rules below and the selected style's `.claude/skills/<style>/SKI
 
 - Use the original camera on the spine. Connect the screen recording with its own editable crop and transform. Measure the audio offset, apply it to each source range, then check a visible command and its result near the beginning, middle and end. Keep the relevant toolbar and result in frame.
 - Keep each heading line, caption phrase, background plate and graphic independently selectable. Prefer native Final Cut titles for wording changes. Keep alpha renders available for styled overlays and include an SRT for shorts. For a 1080 × 1920 Skydive-style split, start captions around 65 px, shrink long lines to fit, and check the seam and face at playback size.
+- For Skydive’s vertical Basic Titles, 65 px is the design target. Start with FCPXML fontSize 36.56 (65 × 1080 / 1920) and shift the baseline down about 23 project pixels from the plate center. Scale both values for shorter type. Verify the imported titles in Final Cut’s viewer for even padding, especially the longest line and highlighted names.
 - Give dialogue, music and each sound cue independent controls. Mute duplicate camera and screen audio when using cleaned dialogue.
 - Validate the XML against Final Cut's installed DTD. Open a new version and verify the actual timeline contains separate source clips, titles and audio. Check the first frame, a split shot and the reveal. A rendered preview only verifies the export.
 
